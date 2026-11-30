@@ -1,6 +1,6 @@
 {
 "sig":"ffb081e9b7",
-"week":"2026-W48",
+"week":"2026-W49",
 "found":{
 "ashby":[
 "1password=1Password",
@@ -111,6 +111,7 @@
 "tailscale=Tailscale",
 "tenstorrent=Tenstorrent",
 "torcrobotics=Torc Robotics",
+"unbounce=Unbounce",
 "vercel=Vercel",
 "waymo=Waymo"
 ],
@@ -204,7 +205,6 @@
 "Tealbook",
 "Ubisoft",
 "Uken Games",
-"Unbounce",
 "Unity",
 "Untether AI",
 "Valsoft",
