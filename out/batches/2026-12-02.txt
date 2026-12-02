@@ -1,0 +1,17 @@
+# batch 2026-12-02: 16 candidates  (id | company | title | location [class] | term | posted | key lines)
+sim-16ab43e5 | OLG | Data & Analytics Student Intern | Toronto, ON, Canada; Sault Ste. Marie, ON, Canada [ca requirements-unknown(max S)] | Winter 2027 | 2026-11-30 | -
+coa-d207f4fe | Cisco | Software Developer QA, Co-op | Montréal, QC; Kanata, ON; Hybrid, +1 more [ca requirements-unknown(max S)] | - | 2026-11-30 | -
+coa-b365cf6c | Bruce Power | Data Analytics Development, Intern | Canada [ca requirements-unknown(max S)] | Summer 2027; 4 months | 2026-11-30 | -
+coa-82e07ba6 | Medtronic | Customer Analytics & Digital Demand Generation, Intern | Brampton, ON [ca requirements-unknown(max S)] | - | 2026-11-30 | -
+cti-24fa9e5a | CAE | Business Intelligence and Applied AI Intern (Winter 2027) | Montreal, QC [ca requirements-unknown(max S)] | Winter 2027 | 2026-11-26 | -
+coa-a1bf938c | CAE | Business Intelligence and Applied AI, Intern; Requires French | Montréal, QC [ca requirements-unknown(max S)] | Winter 2027; 4 or 6 months | 2026-11-25 | -
+sim-a8f955c1 | Avanade | Data Engineering Intern | Ottawa, ON, Canada [ca requirements-unknown(max S)] | Winter 2027 | 2026-11-12 | -
+ash-1bee9d59 | Skydio | Autonomy Engineer Intern, Autonomy Infrastructure, Systems and Tools, 2027 (HQ) | San Mateo, California, United States [us] | - | 2026-12-01 | Term: not stated | If you have a strong foundation in math, theory, and software development and you are interested in d
+sim-6a8aecec | State Street | Software Engineer Intern | Boston, MA [us requirements-unknown(max S)] | Winter 2027, Summer 2027 | 2026-11-24 | -
+sim-242e5906 | Moderna | mRNA Design Co-op - mRNA Design Engineering | Cambridge, MA [us requirements-unknown(max S)] | Winter 2027 | 2026-11-23 | -
+sim-9cf2b3de | Bank of Montreal | Software Engineer Co-op Intern | San Ramon, CA [us requirements-unknown(max S)] | Winter 2027 | 2026-11-22 | -
+sim-032ca83d | State Street | Agentic AI Engineer Intern | Quincy, MA; Burlington, MA [us requirements-unknown(max S)] | Winter 2027, Summer 2027 | 2026-11-17 | -
+sim-f19bc2d7 | State Street | AI Engineer Intern | Cambridge, MA [us requirements-unknown(max S)] | Winter 2027, Summer 2027 | 2026-11-17 | -
+sim-ef5aa259 | State Street | Data Engineering & Product Intern | Boston, MA [us requirements-unknown(max S)] | Winter 2027, Summer 2027 | 2026-11-17 | -
+sim-dd80920f | State Street | Agentic AI Engineering Intern | Quincy, MA; Burlington, MA [us requirements-unknown(max S)] | Winter 2027, Summer 2027 | 2026-11-17 | -
+sim-6333d63b | State Street | Software Engineer Intern - Integration Services | Quincy, MA [us requirements-unknown(max S)] | Winter 2027, Summer 2027 | 2026-11-16 | -
