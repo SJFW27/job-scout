@@ -1,6 +1,6 @@
 {
 "sig":"ffb081e9b7",
-"week":"2026-W49",
+"week":"2026-W50",
 "found":{
 "ashby":[
 "1password=1Password",
@@ -11,7 +11,6 @@
 "clearco=Clearco",
 "clickhouse=ClickHouse",
 "cohere=Cohere",
-"cursor=Cursor",
 "dapper=Dapper Labs",
 "docker=Docker",
 "float=Float",
@@ -149,6 +148,7 @@
 "Confluent",
 "Copperleaf",
 "Coveo",
+"Cursor",
 "D-Wave",
 "Deel",
 "Deep Genomics",
