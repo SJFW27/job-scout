@@ -1,0 +1,2 @@
+# batch 2026-12-08: 1 candidates  (id | company | title | location [class] | term | posted | key lines)
+sim-885c3c50 | G2 | AI Engineering Intern | Chicago, IL [us] | Winter 2027 | 2026-12-06 | Term: Target start: January 2027 | Schedule: Ongoing, year-round, part-time, 15–20 hours per week. | Ability to write an
