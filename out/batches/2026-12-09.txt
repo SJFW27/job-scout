@@ -1,0 +1,5 @@
+# batch 2026-12-09: 4 candidates  (id | company | title | location [class] | term | posted | key lines)
+sim-9a00c8e7 | Validus Risk Management | Macro Strategies Intern Co-op | Toronto, ON, Canada [ca requirements-unknown(max S)] | Winter 2027 | 2026-12-08 | -
+cti-7e8d5cbf | ↳ | Engineering Student Co-op, AI/ML Specialist (Winter 2027) | Richmond, BC [ca requirements-unknown(max S)] | Winter 2027 | 2026-11-20 | -
+sim-ad191666 | RAVE Aerospace | Product Management Intern | Brea, CA [us requirements-unknown(max S)] | Winter 2027 | 2026-12-08 | -
+sim-f54cd438 | ZOLL Medical | Test Development Engineering Co-op | Chelmsford, MA [us requirements-unknown(max S)] | Winter 2027 | 2026-12-07 | -
