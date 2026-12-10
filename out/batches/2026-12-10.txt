@@ -1,0 +1,5 @@
+# batch 2026-12-10: 4 candidates  (id | company | title | location [class] | term | posted | key lines)
+cti-8467da08 | Generac | Software Engineer Co-op | Toronto, ON [ca requirements-unknown(max S)] | - | 2026-12-08 | -
+coa-2ca91165 | Brave | Systems Build, Intern | Canada [ca] | 4 months | 2026-11-23 | Term: Software Engineering Intern - Waterloo University - Winter Session
+sim-677286c6 | UntilLabs | Robotics & Software Intern | United States [us] | Winter 2027, Spring 2027 | 2026-12-09 | Term: not stated | Currently pursuing or recently completed a degree in Mechanical Engineering, Electrical Engineering, 
+ash-bae3d8af | Cerebras | System Engineer Intern | Sunnyvale, CA (remote) [us] | - | 2026-12-09 | Term: not stated | Currently pursuing or recently completed a BS or preferred MS in Electrical Engineering, Computer Eng
