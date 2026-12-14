@@ -1,6 +1,6 @@
 {
 "sig":"ffb081e9b7",
-"week":"2026-W50",
+"week":"2026-W51",
 "found":{
 "ashby":[
 "1password=1Password",
@@ -38,7 +38,6 @@
 "sentry=Sentry",
 "skydio=Skydio",
 "snowflake=Snowflake",
-"spare=Spare Labs",
 "supabase=Supabase",
 "temporal=Temporal",
 "thinkific=Thinkific",
@@ -200,6 +199,7 @@
 "Signal 1",
 "Snapcommerce",
 "Sourcegraph",
+"Spare Labs",
 "Super.com",
 "Symend",
 "Tealbook",
