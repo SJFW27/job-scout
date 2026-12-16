@@ -1,0 +1,2 @@
+# batch 2026-12-16: 1 candidates  (id | company | title | location [class] | term | posted | key lines)
+sim-37ee9085 | Nokia | TRX Engineer Co-op | Dallas, TX [us] | Winter 2027 | 2026-12-15 | Term: Duration : 4 Months / Date : Jan–May 2027 | Currently a candidate for a Master’s or bachelor's degree in Electrica
