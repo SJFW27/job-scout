@@ -1,6 +1,6 @@
 {
 "sig":"ffb081e9b7",
-"week":"2026-W51",
+"week":"2026-W52",
 "found":{
 "ashby":[
 "1password=1Password",
@@ -34,7 +34,6 @@
 "procurify=Procurify",
 "ramp=Ramp",
 "replit=Replit",
-"sanctuary=Sanctuary AI",
 "sentry=Sentry",
 "skydio=Skydio",
 "snowflake=Snowflake",
@@ -43,7 +42,6 @@
 "thinkific=Thinkific",
 "top-hat=Top Hat",
 "trulioo=Trulioo",
-"visier=Visier",
 "wealthsimple=Wealthsimple",
 "weaviate=Weaviate",
 "webflow=Webflow",
@@ -194,6 +192,7 @@
 "Retool",
 "Rippling",
 "Rose Rocket",
+"Sanctuary AI",
 "Semios",
 "Showpass",
 "Signal 1",
@@ -211,6 +210,7 @@
 "Vecna Robotics",
 "Vention",
 "Vidyard",
+"Visier",
 "Wave",
 "Wealthica",
 "Xanadu",
