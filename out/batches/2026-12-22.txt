@@ -1,0 +1,4 @@
+# batch 2026-12-22: 3 candidates  (id | company | title | location [class] | term | posted | key lines)
+sim-c24a7bb2 | Jonas Software | AI Software Engineer Intern | Markham, ON, Canada [ca requirements-unknown(max S)] | Winter 2027 | 2026-12-20 | -
+coa-6ce149db | Jonas Software | AI Software Engineering, Intern | Markham, ON [ca requirements-unknown(max S)] | Winter 2027; 4 months | 2026-12-20 | -
+sim-b3c92eb8 | TMRW Sports | Technical Intern - AI & Business Solutions | Palm Beach Gardens, FL [us] | Winter 2027 | 2026-11-19 | Term: Duration: January 2027 – April 2027 / Targeting a winter 2026-27 launch, WTGL will feature teams of the world’s be
