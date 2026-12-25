@@ -1,0 +1,4 @@
+# batch 2026-12-25: 3 candidates  (id | company | title | location [class] | term | posted | key lines)
+sim-fb3481f9 | IBM | Applied AI Specialist Intern - Front-End Development | Bedford, NS, Canada [ca requirements-unknown(max S)] | Winter 2027 | 2026-12-25 | -
+sim-f61dcac0 | IBM | AI Native Systems Research Scientist Intern | Yorktown Heights, NY [us requirements-unknown(max S)] | Winter 2027 | 2026-12-25 | -
+sim-22e5c1a1 | IBM | Research Intern - AI and Quantum Algorithms for Optimization | Yorktown Heights, NY [us requirements-unknown(max S)] | Winter 2027 | 2026-12-25 | -
