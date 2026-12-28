@@ -1,6 +1,6 @@
 {
 "sig":"ffb081e9b7",
-"week":"2026-W52",
+"week":"2026-W53",
 "found":{
 "ashby":[
 "1password=1Password",
@@ -23,7 +23,6 @@
 "lightspeed=Lightspeed",
 "linear=Linear",
 "miovision=Miovision",
-"miro=Miro",
 "modal=Modal",
 "neofinancial=Neo Financial",
 "notion=Notion",
@@ -42,6 +41,7 @@
 "thinkific=Thinkific",
 "top-hat=Top Hat",
 "trulioo=Trulioo",
+"visier=Visier",
 "wealthsimple=Wealthsimple",
 "weaviate=Weaviate",
 "webflow=Webflow",
@@ -175,6 +175,7 @@
 "Mappedin",
 "Martello",
 "MindBridge",
+"Miro",
 "MistyWest",
 "Mojio",
 "Moment Factory",
@@ -210,7 +211,6 @@
 "Vecna Robotics",
 "Vention",
 "Vidyard",
-"Visier",
 "Wave",
 "Wealthica",
 "Xanadu",
